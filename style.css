@@ -136,3 +136,116 @@ footer { background: #041b39; color: #d4e1f0; padding: 55px 0 20px; }
   background-color: #b0eb1b;
 color: blue;
 }
+/* BEAUTIFUL BLUE GALAXY BACKGROUND */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 75% 50%, rgba(0, 120, 255, 0.35), transparent 35%),
+        radial-gradient(circle at 20% 20%, rgba(0, 80, 255, 0.3), transparent 40%),
+        linear-gradient(135deg, #020b30, #031b55, #00051c);
+
+    color: white;
+    isolation: isolate;
+}
+
+/* GLOWING CIRCULAR LIGHT WAVES */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 750px;
+    height: 750px;
+    right: -100px;
+    top: -180px;
+
+    background:
+        repeating-radial-gradient(
+            ellipse at center,
+            transparent 0px,
+            transparent 25px,
+            rgba(0, 140, 255, 0.35) 27px,
+            rgba(100, 200, 255, 0.8) 29px,
+            transparent 32px
+        );
+
+    border-radius: 50%;
+    transform: rotate(-15deg);
+    filter: drop-shadow(0 0 12px #008cff);
+    opacity: 0.8;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(circle at 15% 15%, white 1px, transparent 2px),
+        radial-gradient(circle at 35% 70%, #65caff 1px, transparent 2px),
+        radial-gradient(circle at 65% 20%, white 1px, transparent 2px),
+        radial-gradient(circle at 85% 75%, #55aaff 2px, transparent 3px),
+        radial-gradient(circle at 50% 45%, white 1px, transparent 2px),
+        radial-gradient(circle at 75% 35%, #70d5ff 1px, transparent 2px);
+
+    background-size:
+        100px 100px,
+        130px 130px,
+        150px 150px,
+        120px 120px,
+        90px 90px,
+        170px 170px;
+
+    animation: stars 8s linear infinite;
+
+    opacity: 0.8;
+    z-index: -1;
+    pointer-events: none;
+}
+
+@keyframes stars {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-30px);
+    }
+}
+
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    color: #ffffff;
+}
+
+.hero p {
+    color: #d5e7ff;
+}
+
+.hero .btn.yellow {
+    box-shadow: 0 0 15px rgba(0, 150, 255, 0.5);
+    transition: 0.3s;
+}
+
+.hero .btn.yellow:hover {
+    box-shadow: 0 0 30px #008cff;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+    .hero::before {
+        width: 450px;
+        height: 450px;
+        right: -200px;
+        top: 0;
+    }
+}
