@@ -249,3 +249,192 @@ color: blue;
         top: 0;
     }
 }
+
+
+/* BEAUTIFUL SERVICE CARDS */
+
+.card {
+    background: linear-gradient(145deg, #09234b, #04152f);
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid rgba(0, 145, 255, 0.35);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #00aaff;
+    box-shadow: 0 12px 35px rgba(0, 140, 255, 0.35);
+}
+
+.card .icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #007bff, #00d4ff);
+    color: white;
+    font-size: 27px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(0, 145, 255, 0.4);
+}
+
+.card h3 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #b8cce5;
+    line-height: 1.7;
+}
+
+.card a {
+    color: #36baff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.card a:hover {
+    color: white;
+}
+
+
+/* WHY CHOOSE US CARDS */
+
+.point {
+    display: flex;
+    gap: 18px;
+    padding: 20px;
+    margin-bottom: 15px;
+    background: white;
+    border-radius: 15px;
+    border: 1px solid #d4e9ff;
+    box-shadow: 0 5px 18px rgba(0, 70, 150, 0.08);
+    transition: 0.3s ease;
+}
+
+.point:hover {
+    transform: translateX(7px);
+    box-shadow: 0 8px 25px rgba(0, 100, 200, 0.18);
+}
+
+.point-icon {
+    min-width: 45px;
+    height: 45px;
+    background: linear-gradient(135deg, #006eff, #00c6ff);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    font-size: 22px;
+}
+
+
+
+/* STATISTICS CARDS */
+
+.stat {
+    background: linear-gradient(145deg, #07316a, #03152e);
+    padding: 22px 15px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid rgba(0, 160, 255, 0.4);
+    transition: 0.3s;
+}
+
+.stat:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 0 22px rgba(0, 140, 255, 0.4);
+}
+
+.stat strong {
+    display: block;
+    font-size: 30px;
+    color: #38baff;
+    margin-bottom: 8px;
+}
+
+.stat span {
+    color: white;
+    font-size: 13px;
+}
+
+
+
+/* PROCESS CARDS */
+
+.step {
+    display: flex;
+    gap: 20px;
+    padding: 22px;
+    margin-bottom: 18px;
+    background: linear-gradient(145deg, #092b5b, #04152e);
+    border: 1px solid rgba(0, 145, 255, 0.35);
+    border-radius: 16px;
+    transition: 0.4s;
+}
+
+.step:hover {
+    transform: translateX(8px);
+    box-shadow: 0 0 25px rgba(0, 140, 255, 0.3);
+}
+
+.step h3 {
+    color: white;
+}
+
+.step p {
+    color: #c0d4ed;
+    line-height: 1.6;
+}
+
+.number {
+    min-width: 45px;
+    height: 45px;
+    background: linear-gradient(135deg, #007bff, #00d4ff);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+
+/* CONTACT CARDS */
+
+.contact-box {
+    background: linear-gradient(145deg, #0a3470, #03172f);
+    border: 1px solid rgba(0, 170, 255, 0.5);
+    border-radius: 18px;
+    padding: 30px;
+    color: white;
+    text-decoration: none;
+    transition: 0.4s ease;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.contact-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 30px rgba(0, 150, 255, 0.4);
+    border-color: #00c8ff;
+}
+
+.contact-box small {
+    display: block;
+    color: #9bcfff;
+    margin: 12px 0;
+}
+
+.contact-box b {
+    color: white;
+}
